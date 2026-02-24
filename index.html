@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Write And Create Summer Classes - Where Little Hands Create Big Dreams. Creative art classes for children aged 4–14.">
+<title>Write And Create Summer Classes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--blue:#A7D8FF;
+--yellow:#FFF3B0;
+--coral:#FF8E8E;
+--mint:#B8F2E6;
+--dark:#333;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff;
+color:var(--dark);
+}
+
+h1,h2,h3{
+font-family:'Nunito',sans-serif;
+}
+
+section{
+padding:70px 20px;
+text-align:center;
+}
+
+.hero{
+background:linear-gradient(135deg,var(--blue),var(--mint));
+padding:120px 20px;
+border-bottom-left-radius:50px;
+border-bottom-right-radius:50px;
+position:relative;
+overflow:hidden;
+}
+
+.hero::after{
+content:"🎨 ✏️ 🖍️ 🌈";
+position:absolute;
+bottom:10px;
+left:50%;
+transform:translateX(-50%);
+font-size:40px;
+opacity:0.3;
+}
+
+.hero h1{
+font-size:2.5rem;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:1.1rem;
+margin-bottom:20px;
+}
+
+.btn{
+background:var(--coral);
+border:none;
+padding:12px 28px;
+border-radius:30px;
+color:#fff;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.grid{
+display:grid;
+gap:25px;
+margin-top:30px;
+}
+
+.course-grid,.benefit-grid,.pricing-grid,.testimonial-grid{
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+.card{
+background:var(--yellow);
+padding:25px;
+border-radius:25px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.recommended{
+background:var(--coral);
+color:white;
+transform:scale(1.05);
+}
+
+.benefit{
+background:var(--mint);
+padding:25px;
+border-radius:20px;
+font-weight:600;
+font-size:1.1rem;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+margin-top:25px;
+}
+
+.gallery-item{
+width:100%;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.gallery-item:hover{
+transform:scale(1.05);
+}
+
+.filter-buttons button{
+margin:5px;
+padding:8px 15px;
+border:none;
+border-radius:20px;
+background:var(--blue);
+cursor:pointer;
+}
+
+.testimonial{
+background:var(--yellow);
+padding:25px;
+border-radius:25px;
+}
+
+.testimonial img{
+width:70px;
+height:70px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+form{
+max-width:450px;
+margin:30px auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border-radius:20px;
+border:1px solid #ccc;
+}
+
+.whatsapp{
+display:inline-block;
+margin-top:15px;
+background:#25D366;
+color:white;
+padding:12px 25px;
+border-radius:25px;
+text-decoration:none;
+}
+
+.fade{
+opacity:0;
+transform:translateY(20px);
+transition:0.6s;
+}
+
+.visible{
+opacity:1;
+transform:translateY(0);
+}
+
+footer{
+background:var(--blue);
+padding:25px;
+border-top-left-radius:40px;
+border-top-right-radius:40px;
+margin-top:50px;
+}
+
+/* Modal */
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+justify-content:center;
+align-items:center;
+}
+
+.modal img{
+max-width:90%;
+border-radius:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="hero">
+<h1>Write And Create Summer Classes</h1>
+<p>Where Little Hands Create Big Dreams</p>
+<button class="btn">Book Free Demo Class</button>
+</header>
+<section>
+<h2>Class Schedule</h2>
+
+<div style="max-width:600px;margin:30px auto;background:#B8F2E6;padding:25px;border-radius:25px;">
+  
+  <h3>Weekday Batches</h3>
+  <p><strong>Wednesday & Friday</strong></p>
+  <p>🕠 5:30 PM – 7:00 PM</p>
+  
+  <hr style="margin:20px 0;border:none;border-top:1px solid #ccc;">
+  
+  <h3>Weekend Batches</h3>
+  <p><strong>Saturday & Sunday</strong></p>
+  <p>🕑 2:00 PM – 3:30 PM</p>
+
+</div>
+</section>
+<!-- ABOUT -->
+<section class="fade">
+<h2>About Us</h2>
+<p style="max-width:700px;margin:auto;margin-top:20px;">
+We nurture creativity, confidence, and imagination in children aged 4–14 through guided art education in a safe and joyful environment. Small batch sizes ensure personal attention and skill development.
+</p>
+</section>
+
+<!-- COURSES -->
+<section class="fade">
+<h2>Our Courses</h2>
+<div class="grid course-grid">
+
+<div class="card">
+<h3>Tiny Artists (4–6)</h3>
+<p>Duration: 3 Months</p>
+<p>Skills: Coloring, Shapes, Creativity</p>
+<p>2 Classes / Week</p>
+<button class="btn">Enroll</button>
+</div>
+
+<div class="card">
+<h3>Junior Creators (7–10)</h3>
+<p>Duration: 6 Months</p>
+<p>Skills: Sketching, Watercolor</p>
+<p>2 Classes / Week</p>
+<button class="btn">Enroll</button>
+</div>
+
+<div class="card">
+<h3>Young Masters (11–14)</h3>
+<p>Duration: 6 Months</p>
+<p>Skills: Advanced Drawing, Shading</p>
+<p>3 Classes / Week</p>
+<button class="btn">Enroll</button>
+</div>
+
+</div>
+</section>
+
+<!-- BENEFITS -->
+<section class="fade">
+<h2>Why Choose Us</h2>
+<div class="grid benefit-grid">
+<div class="benefit">🎨 Boost Creativity</div>
+<div class="benefit">🧠 Improve Focus</div>
+<div class="benefit">💪 Build Confidence</div>
+<div class="benefit">✍️ Enhance Motor Skills</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="fade">
+<h2>Student Artwork</h2>
+
+<div class="filter-buttons">
+<button onclick="filterGallery('all')">All</button>
+<button onclick="filterGallery('crayon')">Crayons</button>
+<button onclick="filterGallery('water')">Watercolor</button>
+<button onclick="filterGallery('sketch')">Sketching</button>
+</div>
+
+<div class="gallery-grid">
+<img src="drawing1.jpg" class="gallery-item crayon" onclick="openModal(this.src)">
+<img src="drawing2.jpg" class="gallery-item water" onclick="openModal(this.src)">
+<img src="drawing3.jpg" class="gallery-item sketch" onclick="openModal(this.src)">
+<img src="drawing4.jpg" class="gallery-item sketch" onclick="openModal(this.src)">
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="fade">
+<h2>Parent Testimonials</h2>
+<div class="grid testimonial-grid">
+<div class="testimonial">
+<img src="https://i.pravatar.cc/100">
+<p>"My child gained so much confidence and focus!"</p>
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section class="fade">
+<h2>Course Fee</h2>
+
+<div class="grid pricing-grid">
+<div class="card recommended">
+<h3>Summer Creative Batch</h3>
+<p style="font-size:1.8rem;font-weight:700;">₹1,200</p>
+<p>Per Student</p>
+<p style="margin-top:10px;color:#d9534f;font-weight:600;">
+🔥 Only 15 Seats Available
+</p>
+<button class="btn" onclick="bookSeat()">Reserve Seat</button>
+</div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<form id="contactForm">
+<input type="text" id="parentName" placeholder="Parent Name" required>
+<input type="email" id="parentEmail" placeholder="Email" required>
+<textarea id="parentMessage" placeholder="Message" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+</form>
+
+<a href="javascript:void(0)" onclick="openWhatsApp()" class="whatsapp">
+Chat on WhatsApp
+</a>
+
+<div style="margin-top:20px;">
+<h3>FAQ</h3>
+<p><strong>Are classes safe?</strong> Yes, fully supervised.</p>
+<p><strong>Batch size?</strong> Max 15 students.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Drawing Academy</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="closeModal()">
+<img id="modalImg">
+</div>
+
+<script>
+let totalSeats = 15;
+let bookedSeats = 0;
+
+function bookSeat(){
+if(bookedSeats < totalSeats){
+bookedSeats++;
+alert("Seat Reserved Successfully! Remaining Seats: " + (totalSeats - bookedSeats));
+}else{
+alert("Sorry, All 15 Seats Are Filled!");
+}
+}
+// Fade animation
+const faders=document.querySelectorAll('.fade');
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('visible');
+}
+});
+});
+faders.forEach(el=>observer.observe(el));
+
+// Gallery filter
+function filterGallery(cat){
+document.querySelectorAll('.gallery-item').forEach(item=>{
+if(cat==='all'){
+item.style.display='block';
+}else{
+item.style.display=item.classList.contains(cat)?'block':'none';
+}
+});
+}
+
+// Modal
+function openModal(src){
+document.getElementById('modal').style.display='flex';
+document.getElementById('modalImg').src=src;
+}
+function closeModal(){
+document.getElementById('modal').style.display='none';
+}
+
+// WhatsApp Auto Message
+function openWhatsApp(){
+
+let name = document.getElementById("parentName").value;
+let email = document.getElementById("parentEmail").value;
+let message = document.getElementById("parentMessage").value;
+
+let text = `Hello, I am ${name}.
+Email: ${email}
+Message: ${message}
+
+I want to book a seat for Summer Creative Batch (₹1200).`;
+
+let phoneNumber = "919503441604"; // 
+
+let url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(text);
+
+window.location.href = url;
+}
+
+// Form Submit → Send to WhatsApp
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+openWhatsApp();
+this.reset();
+});
+</script>
+</body>
+</html>
